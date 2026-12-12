@@ -1878,5 +1878,25 @@
         "timestamp": "2026-11-13T03:28:41.722646+00:00",
         "timestamp_epoch": 1794540521.7226574,
         "viewed_at": "2026-11-13T03:28:41.722657+00:00"
+    },
+    {
+        "id": "fdaf3a1d-a0a5-4e9b-afaa-da17200e8610",
+        "user_id": "6d1a3384-8d97-4c61-9281-abc025d7dd6b",
+        "content_id": "serie-8",
+        "title": "Peaky Blinders",
+        "type": "serie",
+        "image": "https://cinemx.onrender.com/Cinema-main/images/serie8.jpg",
+        "url": "../Cinema-main/Serie8/index.html",
+        "video": "",
+        "year": "",
+        "genre": "Serie",
+        "duration": "",
+        "rating": "",
+        "season": "",
+        "episode": "",
+        "session_id": "wRal_7pSZ2EXCymx_1T54sO7DYQwEh7zMyEwHu6Cht8",
+        "timestamp": "2026-12-12T23:55:05.601248+00:00",
+        "timestamp_epoch": 1797119705.601258,
+        "viewed_at": "2026-12-12T23:55:05.601258+00:00"
     }
 ]
