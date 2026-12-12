@@ -1898,5 +1898,25 @@
         "timestamp": "2026-12-12T23:55:05.601248+00:00",
         "timestamp_epoch": 1797119705.601258,
         "viewed_at": "2026-12-12T23:55:05.601258+00:00"
+    },
+    {
+        "id": "b9cc134c-3c58-4282-9e9f-5e9252ecf45f",
+        "user_id": "6d1a3384-8d97-4c61-9281-abc025d7dd6b",
+        "content_id": "serie-8",
+        "title": "Peaky Blinders",
+        "type": "Serie",
+        "image": "../Cinema-main/images/serie8.jpg",
+        "url": "../Cinema-main/Serie8/index.html",
+        "video": "https://drive.google.com/file/d/1NXL8zoZXPkyJHbcerpBpGxWdt8ORbQZi/preview",
+        "year": "",
+        "genre": "Serie",
+        "duration": "",
+        "rating": "",
+        "season": 1,
+        "episode": 1,
+        "session_id": "wRal_7pSZ2EXCymx_1T54sO7DYQwEh7zMyEwHu6Cht8",
+        "timestamp": "2026-12-12T23:55:07.179348+00:00",
+        "timestamp_epoch": 1797119707.1793592,
+        "viewed_at": "2026-12-12T23:55:07.179359+00:00"
     }
 ]
